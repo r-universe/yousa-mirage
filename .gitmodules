@@ -5,7 +5,7 @@
 [submodule "ahocorasick"]
 	path = ahocorasick
 	url = https://github.com/Yousa-Mirage/r-ahocorasick
-	branch = v0.2.0
+	branch = v0.3.0
 [submodule "cidian"]
 	path = cidian
 	url = https://github.com/Yousa-Mirage/r-cidian
