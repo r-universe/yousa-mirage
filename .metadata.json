@@ -14,5 +14,9 @@
   {
     "package": "cidian",
     "releasetag": true
+  },
+  {
+    "package": "polarsreadstat",
+    "releasetag": true
   }
 ]

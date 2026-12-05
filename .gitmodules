@@ -18,3 +18,7 @@
 	path = jiebaRS
 	url = https://github.com/Yousa-Mirage/jiebaRS
 	branch = v0.4.1
+[submodule "polarsreadstat"]
+	path = polarsreadstat
+	url = https://github.com/Yousa-Mirage/r-polars-readstat
+	branch = *release
