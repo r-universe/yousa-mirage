@@ -10,6 +10,10 @@
 	path = cidian
 	url = https://github.com/Yousa-Mirage/r-cidian
 	branch = v0.2.0
+[submodule "ferry"]
+	path = ferry
+	url = https://github.com/Yousa-Mirage/ferry
+	branch = *release
 [submodule "ggtypst"]
 	path = ggtypst
 	url = https://github.com/Yousa-Mirage/ggtypst

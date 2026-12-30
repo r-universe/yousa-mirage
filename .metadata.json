@@ -18,5 +18,9 @@
   {
     "package": "polarsreadstat",
     "releasetag": true
+  },
+  {
+    "package": "ferry",
+    "releasetag": true
   }
 ]
