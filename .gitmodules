@@ -25,4 +25,4 @@
 [submodule "polarsreadstat"]
 	path = polarsreadstat
 	url = https://github.com/Yousa-Mirage/PolarsReadStat
-	branch = v0.2.2
+	branch = v0.3.0
