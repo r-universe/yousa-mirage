@@ -13,7 +13,7 @@
 [submodule "ferry"]
 	path = ferry
 	url = https://github.com/Yousa-Mirage/ferry
-	branch = v0.1.0
+	branch = v0.1.1
 [submodule "ggtypst"]
 	path = ggtypst
 	url = https://github.com/Yousa-Mirage/ggtypst
